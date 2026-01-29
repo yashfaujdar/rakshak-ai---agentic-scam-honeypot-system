@@ -1,0 +1,7 @@
+{
+  "name": "Rakshak AI – Agentic Scam Honeypot System",
+  "description": "An AI-powered cybersecurity system designed to detect scams and deploy agentic honeypot personas to waste scammers' time and extract intelligence.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
